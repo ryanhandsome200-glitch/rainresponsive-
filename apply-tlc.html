@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Apply — TLC Cooperative | RAIN Ecosystem</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <a href="dashboard.html" class="utility-login">Login</a>
+        <span class="sep">|</span>
+        <a href="apply.html" class="btn-utility">Apply Now</a>
+        <span class="sep">|</span>
+        <a href="pfia.html">Investor Portal</a>
+        <span class="sep">|</span>
+        <span>Language: <strong>EN</strong> · <a href="#">FIL</a></span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo-link" href="index.html">
+          <span class="logo-mark" aria-hidden="true">RAIN</span>
+          <span class="logo-text"><strong>RAIN Ecosystem</strong><span>TLC Affiliation</span></span>
+        </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+        </button>
+        <nav id="site-nav" class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About RAIN</a></li>
+            <li class="has-mega">
+              <a href="#">Our Pillars</a>
+              <div class="mega" role="menu">
+                <a class="pillar-link rmcs" href="rmcs.html">RMCS OPC</a>
+                <a class="pillar-link tlc" href="tlc.html">TLC Cooperative</a>
+                <a class="pillar-link kr" href="kr.html">Kababayan Republika</a>
+                <a class="pillar-link pfia" href="pfia.html">PFIA</a>
+              </div>
+            </li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="opportunities.html">Opportunities</a></li>
+            <li><a href="apply.html" aria-current="page">Apply</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" style="padding-top: 2rem">
+        <div class="wrap">
+          <h1>TLC — Cooperative Affiliation</h1>
+          <p class="form-note">Routes to Google Sheet: TLC_Affiliates · PMES scheduling with TLC team.</p>
+          <form class="form-page card" style="margin-top: 1.5rem; padding: 2rem" data-multi-step data-static="1">
+            <div class="progress"><div class="progress-bar" style="width: 50%"></div></div>
+
+            <div class="form-step">
+              <h2>Step 1 — Cooperative identity</h2>
+              <div class="form-group">
+                <label for="tlc-name">Cooperative name</label>
+                <input id="tlc-name" name="cooperative_name" required />
+              </div>
+              <div class="form-group">
+                <label for="tlc-cda">CDA registration number</label>
+                <input id="tlc-cda" name="cda_number" required />
+              </div>
+              <div class="form-group">
+                <label for="tlc-type">Cooperative type</label>
+                <input id="tlc-type" name="cooperative_type" required />
+              </div>
+              <div class="form-group">
+                <label for="tlc-contact">Contact person</label>
+                <input id="tlc-contact" name="contact_person" required />
+              </div>
+              <div class="form-group">
+                <label for="tlc-email">Email</label>
+                <input id="tlc-email" name="email" type="email" required />
+              </div>
+              <div class="form-group">
+                <label for="tlc-phone">Phone</label>
+                <input id="tlc-phone" name="phone" type="tel" required />
+              </div>
+            </div>
+
+            <div class="form-step" hidden>
+              <h2>Step 2 — Location &amp; project interest</h2>
+              <div class="form-group">
+                <label for="tlc-loc">Barangay / Municipality / Province</label>
+                <textarea id="tlc-loc" name="location" required rows="2"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="tlc-mem">Current membership count</label>
+                <input id="tlc-mem" name="membership_count" type="number" min="1" required />
+              </div>
+              <div class="form-group">
+                <label for="tlc-prod">Products / services</label>
+                <textarea id="tlc-prod" name="products" rows="2"></textarea>
+              </div>
+              <div class="form-group">
+                <span>Project site interest</span>
+                <div class="checkbox-row"><input type="checkbox" id="t1" name="sites" value="atub" /><label for="t1">Atub Islet</label></div>
+                <div class="checkbox-row"><input type="checkbox" id="t2" name="sites" value="transient" /><label for="t2">Transient House</label></div>
+                <div class="checkbox-row"><input type="checkbox" id="t3" name="sites" value="batangas" /><label for="t3">Batangas Food Park</label></div>
+              </div>
+              <div class="form-group checkbox-row">
+                <input id="tlc-consent" type="checkbox" required />
+                <label for="tlc-consent">I agree to the <a href="privacy.html">Privacy Policy</a> and RA 10173 consent.</label>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem">
+              <button type="button" class="btn btn-navy" data-step-back hidden style="background: #fff; color: var(--navy); border: 2px solid var(--tlc)">Back</button>
+              <button type="button" class="btn btn-tlc" data-step-next>Continue</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo-link" href="index.html"><span class="logo-mark">RAIN</span><span class="logo-text"><strong>RAIN</strong><span>TLC</span></span></a>
+        </div>
+        <div><h3>Legal</h3><ul><li><a href="privacy.html">Privacy</a></li></ul></div>
+        <div>
+          <h3>Pillars</h3>
+          <ul>
+            <li><a href="rmcs.html">RMCS</a></li>
+            <li><a href="tlc.html">TLC</a></li>
+            <li><a href="kr.html">KR</a></li>
+            <li><a href="pfia.html">PFIA</a></li>
+          </ul>
+        </div>
+        <div><form class="newsletter" data-static="1"><input type="email" placeholder="Email" aria-label="Email" /><button type="submit" class="btn btn-gold">Sign up</button></form></div>
+      </div>
+      <p class="footer-bottom">© <span id="y"></span> RAIN Ecosystem</p>
+    </footer>
+    <div class="cookie-banner" role="dialog" aria-label="Cookie notice">
+      <p>See <a href="privacy.html">Privacy Policy</a>.</p>
+      <button type="button" class="btn btn-gold" data-cookie-accept>Accept</button>
+    </div>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="script.js" defer></script>
+  </body>
+</html>

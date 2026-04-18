@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="PFIA investor application — RAIN Ecosystem." />
+    <title>Apply — PFIA | RAIN Ecosystem</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <a href="dashboard.html" class="utility-login">Login</a>
+        <span class="sep">|</span>
+        <a href="apply.html" class="btn-utility">Apply Now</a>
+        <span class="sep">|</span>
+        <a href="pfia.html">Investor Portal</a>
+        <span class="sep">|</span>
+        <span>Language: <strong>EN</strong> · <a href="#">FIL</a></span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo-link" href="index.html">
+          <span class="logo-mark" aria-hidden="true">RAIN</span>
+          <span class="logo-text"><strong>RAIN Ecosystem</strong><span>PFIA Application</span></span>
+        </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+        </button>
+        <nav id="site-nav" class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About RAIN</a></li>
+            <li class="has-mega">
+              <a href="#">Our Pillars</a>
+              <div class="mega" role="menu">
+                <a class="pillar-link rmcs" href="rmcs.html">RMCS OPC</a>
+                <a class="pillar-link tlc" href="tlc.html">TLC Cooperative</a>
+                <a class="pillar-link kr" href="kr.html">Kababayan Republika</a>
+                <a class="pillar-link pfia" href="pfia.html">PFIA</a>
+              </div>
+            </li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="opportunities.html">Opportunities</a></li>
+            <li><a href="apply.html" aria-current="page">Apply</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" style="padding-top: 2rem">
+        <div class="wrap">
+          <h1>PFIA — Investor Application</h1>
+          <p class="form-note">Phase 1: static preview — connect to Fluent Forms Pro + Google Sheets (PFIA_Applications tab).</p>
+
+          <form class="form-page card" style="margin-top: 1.5rem; padding: 2rem" data-multi-step data-static="1" novalidate>
+            <div class="progress" aria-hidden="true"><div class="progress-bar" style="width: 50%"></div></div>
+            <p class="form-note">Maximum 2 steps · ≤12 fields · reCAPTCHA v3 on final submit in production</p>
+
+            <div class="form-step" data-step="1">
+              <h2>Step 1 — Identity &amp; contact</h2>
+              <div class="form-group">
+                <label for="pfia-name">Full name</label>
+                <input id="pfia-name" name="full_name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="pfia-nat">Nationality</label>
+                <input id="pfia-nat" name="nationality" required />
+              </div>
+              <div class="form-group">
+                <label for="pfia-country">Country of residence</label>
+                <input id="pfia-country" name="country" required autocomplete="country-name" />
+              </div>
+              <div class="form-group">
+                <label for="pfia-email">Email</label>
+                <input id="pfia-email" name="email" type="email" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="pfia-phone">Phone</label>
+                <input id="pfia-phone" name="phone" type="tel" required autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-step" data-step="2" hidden>
+              <h2>Step 2 — Investment profile</h2>
+              <div class="form-group">
+                <label for="pfia-structure">Investment structure interest (S1–S5)</label>
+                <select id="pfia-structure" name="structure" required>
+                  <option value="">Select…</option>
+                  <option>S1 — Grant / Livelihood</option>
+                  <option>S2 — Joint Venture</option>
+                  <option>S3 — Revenue Share</option>
+                  <option>S4 — Equity Partnership</option>
+                  <option>S5 — Full Enterprise / Holdings</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pfia-range">Investment range</label>
+                <select id="pfia-range" name="range" required>
+                  <option value="">Select…</option>
+                  <option>Under PHP 100K (may redirect to KR community programs)</option>
+                  <option>PHP 100K – 1M</option>
+                  <option>PHP 1M – 10M</option>
+                  <option>PHP 10M+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pfia-sof">Source of funds declaration (international investors)</label>
+                <textarea id="pfia-sof" name="source_of_funds" rows="3"></textarea>
+                <p class="form-note">Conditional: hide for Filipino nationality in Fluent Forms.</p>
+              </div>
+              <div class="form-group">
+                <label for="pfia-hear">How did you hear about PFIA?</label>
+                <input id="pfia-hear" name="referral" />
+              </div>
+              <div class="form-group checkbox-row">
+                <input id="pfia-consent" name="consent" type="checkbox" required />
+                <label for="pfia-consent"
+                  >I agree to the <a href="privacy.html">RAIN Ecosystem Privacy Policy</a> and consent to the processing of my personal data under RA 10173.</label
+                >
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem">
+              <button type="button" class="btn btn-outline-light" data-step-back hidden style="border-color: #c5cbd8; color: var(--navy)">Back</button>
+              <button type="button" class="btn btn-pfia" data-step-next>Continue</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo-link" href="index.html">
+            <span class="logo-mark" aria-hidden="true">RAIN</span>
+            <span class="logo-text"><strong>RAIN Ecosystem</strong><span>PFIA</span></span>
+          </a>
+        </div>
+        <div>
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Pillars</h3>
+          <ul>
+            <li><a href="rmcs.html">RMCS OPC</a></li>
+            <li><a href="tlc.html">TLC Cooperative</a></li>
+            <li><a href="kr.html">Kababayan Republika</a></li>
+            <li><a href="pfia.html">PFIA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <form class="newsletter" data-static="1">
+            <input type="email" placeholder="Email" aria-label="Email" />
+            <button type="submit" class="btn btn-gold">Sign up</button>
+          </form>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="y"></span> RAIN Ecosystem</p>
+    </footer>
+    <div class="cookie-banner" role="dialog" aria-label="Cookie notice">
+      <p>See <a href="privacy.html">Privacy Policy</a>.</p>
+      <button type="button" class="btn btn-gold" data-cookie-accept>Accept</button>
+    </div>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
